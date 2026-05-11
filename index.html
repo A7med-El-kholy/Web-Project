@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-sacle=1.0" />
+    <link rel="stylesheet" href="css/registration-style.css" />
+    <title>Registeration Form Validator</title>
+  </head>
+  <body>
+    <div class="container">
+      <form id="registration-form">
+        <h1>Register</h1>
+
+        <!-- username -->
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Enter Username" />
+          <!--error message-->
+          <small></small>
+        </div>
+
+        <!-- email -->
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="text" id="email" placeholder="Enter Email" />
+          <!--error message-->
+          <small></small>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter Password" />
+          <!--error message-->
+          <small></small>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="form-group">
+          <label for="confirm-password">Confirm Password</label>
+          <input
+            type="password"
+            id="confirm-password"
+            placeholder="Confirm Password"
+          />
+          <!--error message-->
+          <small></small>
+        </div>
+
+        <!-- submit btn -->
+        <button type="submit">Register</button>
+      </form>
+    </div>
+    <script src="js/registration-js.js"></script>
+  </body>
+</html>
